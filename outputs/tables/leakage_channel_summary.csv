@@ -1,0 +1,3 @@
+platform,platform_orders,commission_overcharge_gbp,price_markup_drift_gbp,bank_short_pay_gbp,recoverable_leakage_gbp,refund_asymmetry_pos_overstatement_gbp,duplicate_pos_overstatement_gbp,missing_pos_unrecorded_gbp,vat_base_undercharge_gbp
+DELIVEROO,4366,241.57,87.57,79.53,408.67,1015.5,555.1,180.96,56.99
+UBER_EATS,3919,270.54,42.04,237.16,549.74,867.07,637.61,181.81,46.79

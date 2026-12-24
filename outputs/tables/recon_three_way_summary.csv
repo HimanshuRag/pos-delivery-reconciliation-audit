@@ -1,0 +1,2 @@
+platform_orders,orders_matched_to_pos,orders_missing_in_pos,pos_orders_missing_on_platform,expected_net_payout_gbp,platform_net_payout_gbp,bank_received_gbp,platform_to_bank_gap_gbp,payout_batches
+8285,8264,21,0,148911.29,148738.61,148421.92,316.69,216

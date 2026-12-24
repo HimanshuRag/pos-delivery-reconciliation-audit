@@ -1,0 +1,8 @@
+effect_type,effect_class,affected_records,value_gbp,avg_value_gbp
+COMMISSION_OVERCHARGE,Recoverable leakage,422,512.11,1.21
+BANK_SHORT_PAY,Recoverable leakage,8,316.69,39.59
+PRICE_MARKUP_DRIFT,Recoverable leakage,61,129.61,2.12
+REFUND_ASYMMETRY,Books discrepancy,225,1882.57,8.37
+DUPLICATE_POS_ENTRY,Books discrepancy,53,1192.71,22.5
+MISSING_POS_SYNC,Unrecorded sales,20,362.77,18.14
+VAT_BASE_DRIFT,Favourable variance,76,103.78,1.37

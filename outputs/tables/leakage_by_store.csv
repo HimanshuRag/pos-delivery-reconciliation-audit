@@ -1,0 +1,5 @@
+store_id,store_name,commission_overcharge_gbp,price_markup_drift_gbp,bank_short_pay_gbp,recoverable_leakage_gbp,books_discrepancy_gbp
+ST01,Soho,190.4,32.21,34.01,256.62,1181.26
+ST02,Canary Wharf,144.1,29.26,202.67,376.03,1055.62
+ST03,Shoreditch,86.45,36.58,29.64,152.67,645.03
+ST04,Manchester,91.16,31.56,50.37,173.09,556.14
