@@ -1,0 +1,5 @@
+store_id,store_name,platform_orders,platform_net_payout_gbp,missing_pos_orders,duplicate_pos_orders,commission_overcharge_orders,price_drift_orders,vat_drift_orders,refund_asymmetry_orders,timing_mismatch_orders,exception_orders,exception_rate_pct,pos_dq_defects,payout_batches,short_paid_batches,late_batches,completeness_score,uniqueness_score,accuracy_score,refund_integrity_score,timeliness_score,overall_dq_score,recoverable_leakage_gbp,books_discrepancy_gbp
+ST01,Soho,2602,50733.77,6,18,147,16,18,57,103,349,13.41,4,54,1,6,99.77,99.31,93.04,97.81,96.04,96.83,256.62,1181.26
+ST02,Canary Wharf,2105,39233.66,6,20,121,12,21,65,94,315,14.96,3,54,4,4,99.71,99.05,92.68,96.91,95.53,96.45,376.03,1055.62
+ST03,Shoreditch,1890,31683.57,2,6,76,18,17,61,100,262,13.86,2,54,1,4,99.89,99.68,94.13,96.77,94.71,96.89,152.67,645.03
+ST04,Manchester,1688,27087.61,7,9,78,15,20,42,69,226,13.39,3,54,2,3,99.59,99.47,93.31,97.51,95.91,96.82,173.09,556.14

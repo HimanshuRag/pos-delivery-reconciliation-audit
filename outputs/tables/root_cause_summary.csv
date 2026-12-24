@@ -1,0 +1,11 @@
+effect_type,records,value_gbp,root_cause,process_owner,recommended_control
+REFUND_ASYMMETRY,225,1882.57,Platform refunds for missing items or late delivery are not posted back to the POS,Store operations / POS integration,Refund webhook write-back to POS; daily refund exception report
+DUPLICATE_POS_ENTRY,53,1192.71,Webhook retry inserts the same external_order_id twice in the POS,POS integration / IT,Idempotency key on external_order_id at POS ingestion
+COMMISSION_OVERCHARGE,422,512.11,Platform billing engine applies the STANDARD commission tier to PROMO / BUNDLE orders instead of the contracted promotional tier,Platform account management / Finance,Automated contract-rate audit on every statement line; dispute file per payout cycle
+MISSING_POS_SYNC,20,362.77,Orders accepted on the platform tablet during an integration outage never reached the POS,POS integration / IT,Outage alerting and replay queue; daily platform-to-POS completeness check
+BANK_SHORT_PAY,8,316.69,Bank credit lower than the platform payout batch total,Finance / Treasury,Batch-level bank match within 2 working days of expected deposit; raise short-pay claim
+PRICE_MARKUP_DRIFT,61,129.61,"Menu markup not applied on the platform listing, so the settled item value equals the POS base price",Menu / Aggregator operations,Weekly menu-price sync check between POS and platform menus
+VAT_BASE_DRIFT,76,103.78,Commission calculated on the VAT-exclusive item value although the contract defines a VAT-inclusive base,Finance,"Monitor; document as favourable variance, confirm contract basis in writing"
+TIMING_MIDNIGHT_CUTOFF,366,0.0,Platform business day rolls orders placed 23:30-23:59 to the next day while the POS keeps the trading date,Finance systems,Reconcile on order timestamp rather than business date; timing items auto-cleared
+SETTLEMENT_LAG,15,0.0,Payout credited later than the contracted payout lag,Platform finance,Track deposit SLA; escalate repeated delays
+SETTLEMENT_LAG_SHORT_PAID,2,0.0,Short-paid batches that were also credited late,Platform finance,Include in short-pay claim

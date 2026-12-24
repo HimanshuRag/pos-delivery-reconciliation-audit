@@ -1,0 +1,24 @@
+kpi_order,kpi,value,unit
+1,POS transactions loaded,13873.0,transactions
+2,Underlying orders simulated,13841.0,orders
+3,Platform orders (Deliveroo + Uber Eats),8285.0,orders
+4,Auto-matched orders (primary status MATCHED),7133.0,orders
+5,Auto-match rate,86.1,percent
+6,Clean-value match rate (within GBP 0.05 and no exception flag),89.99,percent
+7,Orders with any exception (incl. timing),1152.0,orders
+8,Exception rate (incl. timing),13.9,percent
+9,Orders with value-affecting or control exceptions (excl. timing),829.0,orders
+10,Platform net payout,148738.61,GBP
+11,Bank credits received,148421.92,GBP
+12,Commission overcharge,512.11,GBP
+13,Price / markup drift,129.61,GBP
+14,Bank short-pay,316.69,GBP
+15,Recoverable dispute value,958.41,GBP
+16,Recoverable dispute value as % of platform net payout,0.644,percent
+17,Refund asymmetry POS overstatement,1882.57,GBP
+18,Duplicate POS entry overstatement,1192.71,GBP
+19,Missing POS sync unrecorded net payout,362.77,GBP
+20,VAT base drift (favourable undercharge),103.78,GBP
+21,Payout batches,216.0,batches
+22,Payout batches settled on time and in full,193.0,batches
+23,Bank settlement timeliness,92.13,percent
