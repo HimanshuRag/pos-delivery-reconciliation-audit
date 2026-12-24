@@ -1,0 +1,7 @@
+order_month,commission_overcharge_gbp,price_markup_drift_gbp,bank_short_pay_gbp,recoverable_leakage_gbp,refund_asymmetry_pos_overstatement_gbp,vat_base_undercharge_gbp
+2026-01,106.27,23.46,119.63,249.36,335.97,17.54
+2026-02,86.4,32.54,104.36,223.3,368.33,8.31
+2026-03,93.08,7.27,0.0,100.35,254.66,20.25
+2026-04,62.81,24.3,22.14,109.25,217.39,23.2
+2026-05,76.13,18.14,29.64,123.91,348.53,17.63
+2026-06,87.42,23.9,40.92,152.24,357.69,16.85

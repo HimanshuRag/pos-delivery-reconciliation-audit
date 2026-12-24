@@ -1,0 +1,8 @@
+source_system,record_id,store_id,quarantine_reason
+DELIVEROO,DS004188,ST01,DQ-PLT-02 duplicate statement line
+POS,POS-ST01-005273,ST01,DQ-POS-01 missing gross amount
+POS,POS-ST02-009267,ST02,DQ-POS-01 missing gross amount
+POS,POS-ST03-011932,ST03,DQ-POS-01 missing gross amount
+POS,POS-ST04-001484,ST04,DQ-POS-01 missing gross amount
+POS,POS-ST04-002946,ST04,DQ-POS-01 missing gross amount
+UBER_EATS,UP000078,ST01,DQ-PLT-02 duplicate statement line

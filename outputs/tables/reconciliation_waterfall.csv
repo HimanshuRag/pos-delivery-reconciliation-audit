@@ -1,0 +1,11 @@
+step_order,step,step_type,amount_gbp
+1,Expected net payout (POS x contract),total,148911.29
+2,Commission overcharge,decrease,-512.11
+3,Price / markup drift,decrease,-129.61
+4,VAT base drift (favourable),increase,103.78
+5,Rounding residual,residual,2.49
+6,Platform net payout (POS-matched orders),subtotal,148375.84
+7,Orders missing from POS,increase,362.77
+8,Platform statement net payout,subtotal,148738.61
+9,Bank short-pay,decrease,-316.69
+10,Bank credits received,total,148421.92
