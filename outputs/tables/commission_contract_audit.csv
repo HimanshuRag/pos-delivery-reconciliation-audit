@@ -1,0 +1,7 @@
+platform,order_type,contract_tier,contract_commission_rate,completed_orders,platform_item_gross_gbp,contract_commission_gbp,billed_commission_gbp,commission_variance_gbp,overcharged_orders,overcharge_gbp,overcharge_incidence_pct,avg_billed_rate
+DELIVEROO,BUNDLE,BUNDLE,0.27,506,13431.33,3626.48,3684.84,58.36,67,59.96,13.24,0.274
+DELIVEROO,PROMO,PROMO,0.25,841,22437.69,5609.55,5783.49,173.94,131,181.61,15.58,0.2578
+DELIVEROO,STANDARD,STD,0.3,2949,78287.08,23485.66,23440.64,-45.02,0,0.0,0.0,0.3
+UBER_EATS,BUNDLE,BUNDLE,0.26,469,12489.2,3247.21,3331.17,83.96,83,87.04,17.7,0.2671
+UBER_EATS,PROMO,PROMO,0.25,769,20031.84,5007.87,5185.76,177.89,141,183.5,18.34,0.2592
+UBER_EATS,STANDARD,STD,0.3,2625,67158.21,20147.51,20112.09,-35.42,0,0.0,0.0,0.3

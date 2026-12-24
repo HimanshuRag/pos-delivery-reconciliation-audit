@@ -1,0 +1,7 @@
+order_month,platform_orders,auto_match_rate_pct,exception_rate_pct,platform_net_payout_gbp,order_payout_variance_gbp,commission_overcharge_gbp,price_markup_drift_gbp,bank_short_pay_gbp,recoverable_leakage_gbp,refund_asymmetry_pos_overstatement_gbp,late_batches
+2026-01,1441,86.26,13.74,26067.77,111.95,106.27,23.46,119.63,249.36,335.97,2
+2026-02,1238,85.78,14.22,21982.38,110.39,86.4,32.54,104.36,223.3,368.33,2
+2026-03,1414,86.21,13.79,25471.92,79.68,93.08,7.27,0.0,100.35,254.66,2
+2026-04,1400,87.57,12.43,25294.8,63.76,62.81,24.3,22.14,109.25,217.39,4
+2026-05,1483,86.78,13.22,26368.18,76.33,76.13,18.14,29.64,123.91,348.53,4
+2026-06,1309,83.73,16.27,23553.56,93.34,87.42,23.9,40.92,152.24,357.69,1

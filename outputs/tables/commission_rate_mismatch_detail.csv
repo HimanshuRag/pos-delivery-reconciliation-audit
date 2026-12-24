@@ -1,0 +1,11 @@
+platform,order_type,contract_commission_rate,commission_rate_billed,billed_tier_assessment,orders,commission_variance_gbp
+DELIVEROO,BUNDLE,0.27,0.27,Billed at contracted tier,439,-1.6
+DELIVEROO,BUNDLE,0.27,0.3,Billed at STANDARD tier,67,59.96
+DELIVEROO,PROMO,0.25,0.25,Billed at contracted tier,710,-7.67
+DELIVEROO,PROMO,0.25,0.3,Billed at STANDARD tier,131,181.61
+DELIVEROO,STANDARD,0.3,0.3,Billed at contracted tier,2949,-45.02
+UBER_EATS,BUNDLE,0.26,0.26,Billed at contracted tier,386,-3.08
+UBER_EATS,BUNDLE,0.26,0.3,Billed at STANDARD tier,83,87.04
+UBER_EATS,PROMO,0.25,0.25,Billed at contracted tier,628,-5.61
+UBER_EATS,PROMO,0.25,0.3,Billed at STANDARD tier,141,183.5
+UBER_EATS,STANDARD,0.3,0.3,Billed at contracted tier,2625,-35.42
