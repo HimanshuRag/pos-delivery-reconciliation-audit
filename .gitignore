@@ -1,0 +1,15 @@
+# Databases (rebuilt locally by the pipeline)
+*.db
+*.sqlite
+*.sqlite3
+_raw/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
