@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="943.56pt" height="558.169992pt" viewBox="0 0 943.56 558.169992" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-24T19:18:16.659471</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 558.169992 
+L 943.56 558.169992 
+L 943.56 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 127.26 466.848 
+L 936.36 466.848 
+L 936.36 72.864 
+L 127.26 72.864 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m5baf7d2866" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m5baf7d2866" x="174.854118" y="466.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(126.922836 481.759461)">Expected net payout</text>
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(113.653993 492.801977)">(POS base price x contract</text>
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(116.549118 503.844492)">markup and commission)</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m5baf7d2866" x="254.177647" y="466.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(226.111178 481.759461)">Commission</text>
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(228.195553 492.801977)">overcharge</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m5baf7d2866" x="333.501176" y="466.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(300.257551 481.759461)">Price / markup</text>
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(324.069739 492.801977)">drift</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m5baf7d2866" x="412.824706" y="466.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(381.051643 481.759461)">VAT base drift</text>
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(384.605862 492.801977)">(favourable)</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m5baf7d2866" x="492.148235" y="466.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(470.47936 481.759461)">Rounding</text>
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(473.921454 492.801977)">residual</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m5baf7d2866" x="571.471765" y="466.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(525.604733 481.759461)">Platform net payout</text>
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(520.484358 492.801977)">(POS-matched orders)</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m5baf7d2866" x="650.795294" y="466.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(616.198982 481.759461)">Orders missing</text>
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(629.314013 492.801977)">from POS</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m5baf7d2866" x="730.118824" y="466.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(685.57573 481.759461)">Platform statement</text>
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(705.112792 492.801258)">net payout</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m5baf7d2866" x="809.442353" y="466.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(797.888447 481.759461)">Bank</text>
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(787.500353 492.801977)">short-pay</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m5baf7d2866" x="888.765882" y="466.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(860.202757 481.759461)">Bank credits</text>
+      <text style="font-size: 9.2px; font-family: 'DejaVu Sans'" transform="translate(869.034757 492.801977)">received</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11">
+      <path d="M 127.26 466.848 
+L 936.36 466.848 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke: #e3e8ec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <defs>
+       <path id="m9ad59befc5" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m9ad59befc5" x="127.26" y="466.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end" x="120.26" y="470.83677" transform="rotate(-0 120.26 470.83677)">£148,000</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_13">
+      <path d="M 127.26 407.659694 
+L 936.36 407.659694 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke: #e3e8ec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m9ad59befc5" x="127.26" y="407.659694" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end" x="120.26" y="411.648463" transform="rotate(-0 120.26 411.648463)">£148,200</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15">
+      <path d="M 127.26 348.471388 
+L 936.36 348.471388 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke: #e3e8ec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m9ad59befc5" x="127.26" y="348.471388" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end" x="120.26" y="352.460157" transform="rotate(-0 120.26 352.460157)">£148,400</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_17">
+      <path d="M 127.26 289.283082 
+L 936.36 289.283082 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke: #e3e8ec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m9ad59befc5" x="127.26" y="289.283082" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end" x="120.26" y="293.271851" transform="rotate(-0 120.26 293.271851)">£148,600</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_19">
+      <path d="M 127.26 230.094776 
+L 936.36 230.094776 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke: #e3e8ec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m9ad59befc5" x="127.26" y="230.094776" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end" x="120.26" y="234.083545" transform="rotate(-0 120.26 234.083545)">£148,800</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_21">
+      <path d="M 127.26 170.90647 
+L 936.36 170.90647 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke: #e3e8ec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m9ad59befc5" x="127.26" y="170.90647" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end" x="120.26" y="174.895239" transform="rotate(-0 120.26 174.895239)">£149,000</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_23">
+      <path d="M 127.26 111.718164 
+L 936.36 111.718164 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke: #e3e8ec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m9ad59befc5" x="127.26" y="111.718164" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end" x="120.26" y="115.706933" transform="rotate(-0 120.26 115.706933)">£149,200</text>
+     </g>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="63.516016" y="269.856" transform="rotate(-90 63.516016 269.856)">GBP (axis starts at £148,000)</text>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <path d="M 199.444412 197.159443 
+L 229.587353 197.159443 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7f8b96; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 278.767941 348.71406 
+L 308.910882 348.71406 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7f8b96; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 358.091471 387.071042 
+L 388.234412 387.071042 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7f8b96; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 437.415 356.35823 
+L 467.557941 356.35823 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7f8b96; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 516.738529 355.621335 
+L 546.881471 355.621335 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7f8b96; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 596.062059 355.621335 
+L 626.205 355.621335 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7f8b96; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 675.385588 248.262626 
+L 705.528529 248.262626 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7f8b96; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 754.709118 248.262626 
+L 784.852059 248.262626 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7f8b96; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 834.032647 341.984349 
+L 864.175588 341.984349 
+" clip-path="url(#pfd8b93ec67)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7f8b96; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 117.5508 472.75776 
+L 136.9692 460.93824 
+" style="fill: none; stroke: #333333; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 117.5508 478.66752 
+L 136.9692 466.848 
+" style="fill: none; stroke: #333333; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 127.26 466.848 
+L 127.26 72.864 
+" style="fill: none; stroke: #b8c0c8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 127.26 466.848 
+L 936.36 466.848 
+" style="fill: none; stroke: #b8c0c8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 150.263824 466.848 
+L 199.444412 466.848 
+L 199.444412 197.159443 
+L 150.263824 197.159443 
+z
+" clip-path="url(#pfd8b93ec67)" style="fill: #1f3b5c"/>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1f3b5c" x="174.854118" y="188.246385" transform="rotate(-0 174.854118 188.246385)">£148,911.29</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 229.587353 348.71406 
+L 278.767941 348.71406 
+L 278.767941 197.159443 
+L 229.587353 197.159443 
+z
+" clip-path="url(#pfd8b93ec67)" style="fill: #c0504d"/>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0504d" x="254.177647" y="188.246385" transform="rotate(-0 254.177647 188.246385)">−£512.11</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 308.910882 387.071042 
+L 358.091471 387.071042 
+L 358.091471 348.71406 
+L 308.910882 348.71406 
+z
+" clip-path="url(#pfd8b93ec67)" style="fill: #c0504d"/>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0504d" x="333.501176" y="339.801002" transform="rotate(-0 333.501176 339.801002)">−£129.61</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 388.234412 387.071042 
+L 437.415 387.071042 
+L 437.415 356.35823 
+L 388.234412 356.35823 
+z
+" clip-path="url(#pfd8b93ec67)" style="fill: #4f8a5b"/>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4f8a5b" x="412.824706" y="347.445172" transform="rotate(-0 412.824706 347.445172)">+£103.78</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 467.557941 356.35823 
+L 516.738529 356.35823 
+L 516.738529 355.621335 
+L 467.557941 355.621335 
+z
+" clip-path="url(#pfd8b93ec67)" style="fill: #8c96a0"/>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4f8a5b" x="492.148235" y="346.708278" transform="rotate(-0 492.148235 346.708278)">+£2.49</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 546.881471 466.848 
+L 596.062059 466.848 
+L 596.062059 355.621335 
+L 546.881471 355.621335 
+z
+" clip-path="url(#pfd8b93ec67)" style="fill: #4f6d8c"/>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1f3b5c" x="571.471765" y="346.708278" transform="rotate(-0 571.471765 346.708278)">£148,375.84</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 626.205 355.621335 
+L 675.385588 355.621335 
+L 675.385588 248.262626 
+L 626.205 248.262626 
+z
+" clip-path="url(#pfd8b93ec67)" style="fill: #4f8a5b"/>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4f8a5b" x="650.795294" y="239.349569" transform="rotate(-0 650.795294 239.349569)">+£362.77</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 705.528529 466.848 
+L 754.709118 466.848 
+L 754.709118 248.262626 
+L 705.528529 248.262626 
+z
+" clip-path="url(#pfd8b93ec67)" style="fill: #4f6d8c"/>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1f3b5c" x="730.118824" y="239.349569" transform="rotate(-0 730.118824 239.349569)">£148,738.61</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 784.852059 341.984349 
+L 834.032647 341.984349 
+L 834.032647 248.262626 
+L 784.852059 248.262626 
+z
+" clip-path="url(#pfd8b93ec67)" style="fill: #c0504d"/>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c0504d" x="809.442353" y="239.349569" transform="rotate(-0 809.442353 239.349569)">−£316.69</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 864.175588 466.848 
+L 913.356176 466.848 
+L 913.356176 341.984349 
+L 864.175588 341.984349 
+z
+" clip-path="url(#pfd8b93ec67)" style="fill: #1f3b5c"/>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1f3b5c" x="888.765882" y="333.071292" transform="rotate(-0 888.765882 333.071292)">£148,421.92</text>
+   </g>
+   <g id="text_29">
+    <g id="patch_15">
+     <path d="M 369.99 179.215995 
+L 861.791641 179.215995 
+Q 866.541641 179.215995 866.541641 174.465995 
+L 866.541641 151.6608 
+Q 866.541641 146.9108 861.791641 146.9108 
+L 369.99 146.9108 
+Q 365.24 146.9108 365.24 151.6608 
+L 365.24 174.465995 
+Q 365.24 179.215995 369.99 179.215995 
+z
+" style="fill: #f5f7f9; stroke: #c9d2da; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #333333" transform="translate(369.99 159.830243)">Recoverable dispute value = commission overcharge + price/markup drift + bank short-pay = £958.41</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #333333" transform="translate(369.99 171.232841)">Net gap, expected payout to bank received: £489.37</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_16">
+     <path d="M 553.019766 90.292359 
+L 574.019766 90.292359 
+L 574.019766 82.942359 
+L 553.019766 82.942359 
+z
+" style="fill: #1f3b5c; stroke: #1f3b5c; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_30">
+     <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="582.419766" y="90.292359" transform="rotate(-0 582.419766 90.292359)">Total</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 553.019766 106.04318 
+L 574.019766 106.04318 
+L 574.019766 98.69318 
+L 553.019766 98.69318 
+z
+" style="fill: #4f6d8c; stroke: #4f6d8c; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_31">
+     <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="582.419766" y="106.04318" transform="rotate(-0 582.419766 106.04318)">Subtotal</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 647.414766 90.292359 
+L 668.414766 90.292359 
+L 668.414766 82.942359 
+L 647.414766 82.942359 
+z
+" style="fill: #c0504d; stroke: #c0504d; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.814766" y="90.292359" transform="rotate(-0 676.814766 90.292359)">Reduction (leakage)</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 647.414766 106.04318 
+L 668.414766 106.04318 
+L 668.414766 98.69318 
+L 647.414766 98.69318 
+z
+" style="fill: #4f8a5b; stroke: #4f8a5b; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_33">
+     <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.814766" y="106.04318" transform="rotate(-0 676.814766 106.04318)">Increase</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 803.106797 90.292359 
+L 824.106797 90.292359 
+L 824.106797 82.942359 
+L 803.106797 82.942359 
+z
+" style="fill: #8c96a0; stroke: #8c96a0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_34">
+     <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="832.506797" y="90.292359" transform="rotate(-0 832.506797 90.292359)">Rounding residual</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f3b5c" x="7.2" y="19.3575" transform="rotate(-0 7.2 19.3575)">Three-way reconciliation bridge: expected payout to cash received</text>
+  </g>
+  <g id="text_36">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #444444" x="7.2" y="37.296" transform="rotate(-0 7.2 37.296)">Expected net payout rebuilt from POS base prices and the contract rate card, bridged to platform statements and bank credits</text>
+  </g>
+  <g id="text_37">
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="7.2" y="548.928" transform="rotate(-0 7.2 548.928)">Source: realistic synthetic data (seed 20260101), Jan-Jun 2026, 4 stores. outputs/tables/reconciliation_waterfall.csv. Y-axis is broken (starts at £148,000) so adjustments of a few hundred pounds are visible.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfd8b93ec67">
+   <rect x="127.26" y="72.864" width="809.1" height="393.984"/>
+  </clipPath>
+ </defs>
+</svg>
