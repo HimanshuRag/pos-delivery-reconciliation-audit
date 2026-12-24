@@ -1,0 +1,5 @@
+source_system,rules_executed,rules_failed,failed_records,weighted_dq_score
+BANK,5,0,0,100.0
+CROSS_SOURCE,2,1,21,99.85
+PLATFORM,7,1,2,100.0
+POS,11,4,65,99.93

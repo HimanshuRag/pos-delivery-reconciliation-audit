@@ -1,0 +1,5 @@
+batch_status,payout_batches,platform_net_payout_gbp,bank_received_gbp,bank_variance_gbp
+MATCHED,192,130696.11,130696.11,0.0
+SETTLEMENT_LAG,15,12266.38,12266.38,0.0
+BANK_SHORT_PAY,8,5457.77,5141.08,316.69
+MATCHED_SPLIT_DEPOSIT,1,318.35,318.35,0.0

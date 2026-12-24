@@ -1,0 +1,5 @@
+tolerance_band,orders,pct_of_platform_orders,payout_variance_gbp
+MATERIAL_VARIANCE,539,6.51,529.84
+MINOR_VARIANCE,17,0.21,6.78
+NOT_COMPARABLE,21,0.25,0.0
+WITHIN_TOLERANCE,7708,93.04,-1.17
