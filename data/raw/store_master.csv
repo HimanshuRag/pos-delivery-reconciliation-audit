@@ -1,0 +1,5 @@
+store_id,store_name,city,region,opened_date,pos_system
+ST01,Soho,London,London,2021-03-15,Cloud POS (webhook integration)
+ST02,Canary Wharf,London,London,2022-06-01,Cloud POS (webhook integration)
+ST03,Shoreditch,London,London,2020-09-10,Cloud POS (webhook integration)
+ST04,Manchester,Manchester,North West,2023-02-20,Cloud POS (webhook integration)
